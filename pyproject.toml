@@ -13,9 +13,8 @@ authors = [
 maintainers = [
     { name = "Hocine Benkelaya" },
 ]
-license = { file = "LICENSE" }
+license = "LGPL-2.1-or-later"
 classifiers = [
-    "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)",
     "Operating System :: POSIX :: Linux",
     "Operating System :: MacOS",
     "Operating System :: Microsoft :: Windows",
