@@ -66,7 +66,7 @@ else:
     if _compile_test("bzlib.h", "bz2"):
         ARGS.append("-DHAVE_BZLIB")
         LIBS.append("bz2")
-    if _compile_test("lzma.h", "lzma"):
+    if platform.system() != "Darwin" and _compile_test("lzma.h", "lzma"):
         ARGS.append("-DHAVE_XZLIB")
         LIBS.append("lzma")
 

@@ -1,24 +1,22 @@
 from pathlib import Path
 import kenlm
 
-ARPA = """\data\
-ngram 1=5
-ngram 2=3
-
-\1-grams:
--1.0	<unk>
--99	<s>	-0.3
--0.5	</s>
--0.7	hello	-0.2
--0.8	world	-0.1
-
-\2-grams:
--0.2	<s> hello
--0.1	hello world
--0.3	world </s>
-
-\end\
-"""
+ARPA = (
+    "\\data\\\n"
+    "ngram 1=5\n"
+    "ngram 2=3\n\n"
+    "\\1-grams:\n"
+    "-1.0\t<unk>\n"
+    "-99\t<s>\t-0.3\n"
+    "-0.5\t</s>\n"
+    "-0.7\thello\t-0.2\n"
+    "-0.8\tworld\t-0.1\n\n"
+    "\\2-grams:\n"
+    "-0.2\t<s> hello\n"
+    "-0.1\thello world\n"
+    "-0.3\tworld </s>\n\n"
+    "\\end\\\n"
+)
 
 
 def test_score_and_state_transitions(tmp_path: Path):
