@@ -27,10 +27,9 @@ jobs:
           - { os: windows-11-arm, arch: ARM64 }
     steps:
       - uses: actions/checkout@v4
-      - uses: pypa/cibuildwheel@v3.0.0
+      - uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_BUILD: "cp310-* cp311-* cp312-* cp313-* cp314-* cp315-*"
-          CIBW_ENABLE: "cpython-prerelease"
           CIBW_ARCHS: ${{ matrix.arch }}
           CIBW_SKIP: "*-musllinux_* *-win32"
           CIBW_ENVIRONMENT_MACOS: "MACOSX_DEPLOYMENT_TARGET=${{ matrix.deployment }}"
