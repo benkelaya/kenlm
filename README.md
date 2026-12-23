@@ -138,3 +138,7 @@ The kenlm port in vcpkg is kept up to date by Microsoft team members and communi
 ---
 
 The name was Hieu Hoang's idea, not mine.
+
+## Compressed model formats
+
+Prebuilt Windows wheels do not link zlib, bzip2, or liblzma, so compressed `.gz`, `.bz2`, and `.xz` language model files are not read on Windows (use uncompressed `.arpa` or `.klm`/`.binary`). Prebuilt macOS wheels link the system SDK zlib and bzip2 only, so `.xz` files are not read on macOS.
