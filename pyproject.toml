@@ -1,2 +1,36 @@
 [build-system]
-requires = ["setuptools", "wheel", "cmake>=3.10"]
+requires = ["setuptools>=68", "wheel", "Cython>=3.0.11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kenlm-ng"
+version = "0.3.0.post1"
+description = "KenLM Python bindings with prebuilt wheels for Linux, macOS, and Windows (Python 3.10 to 3.15)"
+readme = "README.md"
+authors = [
+    { name = "Kenneth Heafield", email = "kenlm@kheafield.com" },
+]
+maintainers = [
+    { name = "Hocine Benkelaya" },
+]
+license = { file = "LICENSE" }
+classifiers = [
+    "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: C++",
+    "Programming Language :: Cython",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+]
+requires-python = ">=3.10, <3.16"
+
+[project.urls]
+Homepage = "https://github.com/benkelaya/kenlm"
+Original = "https://github.com/kpu/kenlm"
